@@ -49,17 +49,14 @@ export default function ChanakyaAILandingPage() {
               <a href="#testimonials" className="text-muted-foreground hover:text-foreground transition-colors">
                 Testimonials
               </a>
-              {/* <Button variant="outline" size="sm">
-                Login
-              </Button> */}
               <Button
-  size="lg"
-  className="text-lg px-8 py-6 group"
-  onClick={() => window.open("https://nyaygpt.vercel.app", "_blank")}
->
-  Start Free
-  <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
-</Button>
+                size="lg"
+                className="text-lg px-8 py-6 group"
+                onClick={() => window.open("https://nyaygpt.vercel.app", "_blank")}
+              >
+                Start Free
+                <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
+              </Button>
             </div>
 
             {/* Mobile menu button */}
@@ -82,17 +79,13 @@ export default function ChanakyaAILandingPage() {
                   Testimonials
                 </a>
                 <div className="flex space-x-2 pt-2">
-                  {/* <Button variant="outline" size="sm" className="flex-1 bg-transparent">
-                    Login
-                  </Button> */}
-                 <Button
-  size="sm"
-  className="flex-1"
-  onClick={() => window.open("https://nyaygpt.vercel.app", "_blank")}
->
-  Get Started
-</Button>
-
+                  <Button
+                    size="sm"
+                    className="flex-1"
+                    onClick={() => window.open("https://nyaygpt.vercel.app", "_blank")}
+                  >
+                    Get Started
+                  </Button>
                 </div>
               </div>
             </div>
@@ -102,7 +95,7 @@ export default function ChanakyaAILandingPage() {
 
       {/* Hero Section */}
       <section className="relative overflow-hidden bg-gradient-to-br from-background via-card to-background">
-        <div className="absolute inset-0 bg-[url('/subtle-legal-scales-pattern.jpg')] opacity-5"></div>
+        <div className="absolute inset-0 bg-[url('/subtle-legal-scales-pattern.jpg')] opacity-5 pointer-events-none"></div>
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-32">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div className="space-y-8">
@@ -120,19 +113,14 @@ export default function ChanakyaAILandingPage() {
               </div>
 
               <div className="flex flex-col sm:flex-row gap-4">
-               <Button
-  size="lg"
-  className="text-lg px-8 py-6 group"
-  onClick={() => window.open("https://nyaygpt.vercel.app", "_blank")}
->
-  Start Free
-  <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
-</Button>
-
-                {/* <Button variant="outline" size="lg" className="text-lg px-8 py-6 bg-transparent">
-                  <Phone className="mr-2 h-5 w-5" />
-                  Talk to AI Now
-                </Button> */}
+                <Button
+                  size="lg"
+                  className="text-lg px-8 py-6 group"
+                  onClick={() => window.open("https://nyaygpt.vercel.app", "_blank")}
+                >
+                  Start Free
+                  <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
+                </Button>
               </div>
 
               <div className="flex items-center space-x-6 text-sm text-muted-foreground">
@@ -159,8 +147,8 @@ export default function ChanakyaAILandingPage() {
                   className="w-full h-auto rounded-2xl shadow-2xl"
                 />
               </div>
-              <div className="absolute -top-4 -right-4 w-72 h-72 bg-primary/10 rounded-full blur-3xl"></div>
-              <div className="absolute -bottom-4 -left-4 w-72 h-72 bg-accent/10 rounded-full blur-3xl"></div>
+              <div className="absolute -top-4 -right-4 w-72 h-72 bg-primary/10 rounded-full blur-3xl pointer-events-none"></div>
+              <div className="absolute -bottom-4 -left-4 w-72 h-72 bg-accent/10 rounded-full blur-3xl pointer-events-none"></div>
             </div>
           </div>
         </div>
@@ -249,25 +237,23 @@ export default function ChanakyaAILandingPage() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           {/* Action Buttons */}
           <div className="flex flex-col sm:flex-row gap-4 justify-center mb-16">
-           <Button
-  variant="outline"
-  size="lg"
-  className="bg-transparent"
-  onClick={() => window.open("https://nyaygpt.vercel.app", "_blank")}
->
-  Try on Web
-  <ArrowRight className="ml-2 h-4 w-4" />
-</Button>
-
             <Button
-  size="lg"
-  className="bg-green-600 hover:bg-green-700 text-white"
-  onClick={() => window.open("https://wa.me/ais/1435183977724162?s=5", "_blank")}
->
-  <MessageCircle className="mr-2 h-4 w-4" />
-  Connect on WhatsApp
-</Button>
-
+              variant="outline"
+              size="lg"
+              className="bg-transparent"
+              onClick={() => window.open("https://nyaygpt.vercel.app", "_blank")}
+            >
+              Try on Web
+              <ArrowRight className="ml-2 h-4 w-4" />
+            </Button>
+            <Button
+              size="lg"
+              className="bg-green-600 hover:bg-green-700 text-white"
+              onClick={() => window.open("https://wa.me/ais/1435183977724162?s=5", "_blank")}
+            >
+              <MessageCircle className="mr-2 h-4 w-4" />
+              Connect on WhatsApp
+            </Button>
           </div>
 
           {/* Interactive Chat Demo */}
@@ -342,15 +328,14 @@ export default function ChanakyaAILandingPage() {
                 </div>
               </div>
 
-             <Button
-  size="lg"
-  className="bg-green-600 hover:bg-green-700 text-white"
-  onClick={() => window.open("https://wa.me/ais/1435183977724162?s=5", "_blank")}
->
-  <MessageCircle className="mr-2 h-5 w-5" />
-  Start WhatsApp Chat
-</Button>
-
+              <Button
+                size="lg"
+                className="bg-green-600 hover:bg-green-700 text-white"
+                onClick={() => window.open("https://wa.me/ais/1435183977724162?s=5", "_blank")}
+              >
+                <MessageCircle className="mr-2 h-5 w-5" />
+                Start WhatsApp Chat
+              </Button>
             </div>
 
             {/* Right Content - WhatsApp Mockup */}
@@ -595,23 +580,14 @@ export default function ChanakyaAILandingPage() {
               whenever you need it.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-             <Button
-  size="lg"
-  className="text-lg px-8 py-6 group bg-cyan-600 hover:bg-cyan-700 text-white"
-  onClick={() => window.open("https://nyaygpt.vercel.app", "_blank")}
->
-  Get Started Free
-  <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
-</Button>
-
-              {/* <Button
+              <Button
                 size="lg"
-                variant="outline"
-                className="text-lg px-8 py-6 bg-transparent border-white text-white hover:bg-white hover:text-slate-900"
+                className="text-lg px-8 py-6 group bg-cyan-600 hover:bg-cyan-700 text-white"
+                onClick={() => window.open("https://nyaygpt.vercel.app", "_blank")}
               >
-                <Phone className="mr-2 h-5 w-5" />
-                Talk to AI Now
-              </Button> */}
+                Get Started Free
+                <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
+              </Button>
             </div>
             <p className="text-sm opacity-75 text-white">
               ✓ Free to start • ✓ No credit card required • ✓ Available 24/7
